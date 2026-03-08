@@ -61,7 +61,8 @@ a {
 }
 
 .container .header ul a:hover {
-    border-color: white;
+    border-color: gold;
+    color:gold;
 }
 
 .spans {
@@ -202,11 +203,8 @@ a {
     .content {
         position: absolute;
         top: 25%;
-        left: 25%;
-        padding: 20px;
-        color: white;
-        animation: content 2s;
-
+        max-width:50%;
+        margin:0 auto;
     }
 
     .content p {
@@ -225,5 +223,6 @@ a {
         padding: 4px 6px;
     }
 }
+
 
 /* end section */
