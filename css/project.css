@@ -202,8 +202,7 @@ a {
 @media (max-width:768px) {
     .content {
         position: absolute;
-        top: 25%;
-        max-width:50%;
+        top: 35%;
         margin:0 auto;
     }
 
@@ -226,3 +225,4 @@ a {
 
 
 /* end section */
+
